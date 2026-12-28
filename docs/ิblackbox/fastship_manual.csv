@@ -1,0 +1,11 @@
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.5,30,none,50,EP
+TC02,3,120,VIP,127.5,EP
+TC03,5.1,20,regular,190,BVA
+TC04,15,100,VIP,340,EP
+TC05,25,300,VIP,ไม่รับจัดส่ง,EP
+TC06,0.0,100,none,ไม่รับจัดส่ง,BVA
+TC07,6,600,regular,380,EP
+TC08,12,20,VIP,297.5,EP
+TC09,10.1,150,VIP,340,BVA
+TC10,2,450,VIP,170,EP
